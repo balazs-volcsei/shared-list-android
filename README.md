@@ -36,7 +36,7 @@
 ## Screenshots
 
 <p align="center">
-<img width="1280" height="720" alt="sharedlist-social-preview" src="https://github.com/user-attachments/assets/419040e9-edf5-4b3a-be6b-ce8bc3523b4f" />
+<img width="1280" height="720" alt="sharedlist-social-preview" src="docs/social-preview.jpg" />
 </p>
 <br/>
 
